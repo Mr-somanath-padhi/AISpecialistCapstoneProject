@@ -1,0 +1,32 @@
+spring:
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ebookstore
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: true
+
+  jackson:
+    serialization:
+      WRITE_DATES_AS_TIMESTAMPS: false
+
+jwt:
+  secret: MySuperSecretJwtKeyForCapstoneProject12345678901234567890
+  expiration: 86400000
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.springframework.security: INFO
